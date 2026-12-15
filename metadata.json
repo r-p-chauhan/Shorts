@@ -1,0 +1,6 @@
+{
+  "name": "PennyReel — Money-Saving Hacks Video",
+  "description": "A ready-to-watch, downloadable 9:16 vertical photorealistic video showcasing 4 everyday money-saving hacks across subscriptions, groceries, utility bills, and meal prep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
